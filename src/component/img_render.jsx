@@ -6,7 +6,7 @@ import Prev_Next_btn from "./Prev&Next";
 const Img_to_render = () => {
   const [userData, setUserData] = useState([]);
   const [loading, setLoading] = useState(false);
-  const [page, setpage] = useState(1);
+  const [page, setpage] = useState(5);
 
   // this is api that fetch data from server
 
