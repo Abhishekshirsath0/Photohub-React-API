@@ -8,6 +8,7 @@ import { FiExternalLink, FiSearch, FiX, FiDownload } from "react-icons/fi";
 const Img_to_render = () => {
   const [userData, setUserData] = useState([]);
   const [loading, setLoading] = useState(false);
+<<<<<<< HEAD
   const [page, setpage] = useState(1);
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedImg, setSelectedImg] = useState(null);
@@ -16,6 +17,9 @@ const Img_to_render = () => {
   const [theme, setTheme] = useState(() => {
     return localStorage.getItem("photohub_theme") || "dark";
   });
+=======
+  const [page, setpage] = useState(5);
+>>>>>>> e0270a85725669226515c6cd65a930a093ff5640
 
   const toggleTheme = () => {
     const newTheme = theme === "dark" ? "light" : "dark";
